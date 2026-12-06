@@ -1,7 +1,7 @@
 # 白盒周度工单量预测模型（Prophet 基线 × 事件乘数）
 
 > **项目溯源与脱敏说明**：本项目源自我在**拓竹科技（Bambu Lab）客服与售后数据分析实习**期间独立搭建并交付业务每周自运行的周度工单量预测方案，现已**彻底脱敏并工程化重构**为可配置、可复现的通用开源项目。仓库内不含任何真实企业数据、产品型号、内部事故或生产参数，所有示例均由内置合成数据生成器（`seed=42`）驱动。  
-> 业务痛点、建模取舍与面试高频追问拆解请参阅：[项目说明文档.md](项目说明文档.md)。
+> 业务背景、痛点拆解与建模设计思路请参阅：[项目说明文档.md](项目说明文档.md)。
 
 ---
 
@@ -98,7 +98,7 @@ flowchart LR
 | [forecaster/template_generator.py](forecaster/template_generator.py) | 空白 4-Sheet 输入模板生成器 |
 | [forecaster/__main__.py](forecaster/__main__.py) | CLI 入口（`demo` / `run` / `generate-template` / `profiles`） |
 | [tests/test_forecaster.py](tests/test_forecaster.py) | 覆盖配置校验、数据告警、乘数逻辑、白盒恒等式与 Prophet 集成的测试套件 |
-| [项目说明文档.md](项目说明文档.md) | 面向业务方与面试官的详细业务背景、设计思路与高频追问拆解 |
+| [项目说明文档.md](项目说明文档.md) | 详细业务背景、痛点拆解、建模设计取舍与工程演进说明 |
 
 ---
 
