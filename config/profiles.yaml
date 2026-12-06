@@ -1,0 +1,28 @@
+profiles:
+  general_support:
+    description: "High-seasonality general inquiries strongly impacted by recurring commercial campaigns."
+    default_input: "data/demo_general_support.xlsx"
+    output_root: "output/general_support"
+    seasonality_mode: "multiplicative"
+    changepoint_prior_scale: 0.10
+    yearly_fourier_order: 3
+    m_decay: 0.50
+    horizons: [4, 8, 12]
+    min_clean_weeks: 20
+    overlap_strategy: "capped_multiply"
+    max_multiplier: 2.50
+    interval_width: 0.80
+
+  technical_support:
+    description: "Trend-driven technical troubleshooting inquiries with low campaign sensitivity."
+    default_input: "data/demo_technical_support.xlsx"
+    output_root: "output/technical_support"
+    seasonality_mode: "additive"
+    changepoint_prior_scale: 0.12
+    yearly_fourier_order: 3
+    m_decay: 0.30
+    horizons: [4, 8, 12]
+    min_clean_weeks: 20
+    overlap_strategy: "capped_multiply"
+    max_multiplier: 2.00
+    interval_width: 0.80
